@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-11-29T14:57:05.811Z",
-  "last_run_id": "46275615638",
-  "canon_rows_after": 1623,
-  "last_heartbeat_hash": "051b0e1a9217ca2512b99501118a165586bda48bd88afed565e6f0e5231b6bea",
+  "last_tick_at": "2026-11-29T23:38:40.324Z",
+  "last_run_id": "46324410490",
+  "canon_rows_after": 1625,
+  "last_heartbeat_hash": "9997413e7898faa8ecf0020495e8f59e0d2955ad5d4ca0df850c826e8b0678eb",
   "last_witness": {
-    "claim_id": "q11-polylogicai-live",
+    "claim_id": "q12-zenodo-kernel-paper",
     "verdict": "PASS",
-    "detail": "recall 0.78 ≥ 0.6, numerics matched",
-    "row_hash": "4df2dc91fed80605bb2ed8db0171cae4e4f697695adff1a8015a2649431acc11"
+    "detail": "recall 0.89 ≥ 0.6, numerics matched",
+    "row_hash": "623e2c3101b641097a00e89559709cde34dbfebfbab4ab7c3b1aee419ec38a3c"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

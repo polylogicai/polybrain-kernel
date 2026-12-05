@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-05T15:06:51.887Z",
-  "last_run_id": "47534286435",
-  "canon_rows_after": 1641,
-  "last_heartbeat_hash": "b388ebf8dcf2ea7fd17528ee4ce465fa860e373ac5dbcd4c8475cc5968c70355",
+  "last_tick_at": "2026-12-05T23:45:45.818Z",
+  "last_run_id": "47584128117",
+  "canon_rows_after": 1643,
+  "last_heartbeat_hash": "4ba1cb84065ff3019301a52ff0abb32c54f9ac7a2d6d305fefea55414c766738",
   "last_witness": {
-    "claim_id": "q03-conservativity-recall",
+    "claim_id": "q04-five-verdicts",
     "verdict": "PASS",
-    "detail": "recall 0.80 ≥ 0.6, numerics matched",
-    "row_hash": "075c63ddc174580663a842422734b38f46c1bea64c5e84ff847efab4f50593c7"
+    "detail": "recall 1.00 ≥ 0.6, numerics matched",
+    "row_hash": "fc5c8c94be87a2dbc3fc1653ea2624582fddd1318eb5f37ed8ccaa57fb9ea6d1"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

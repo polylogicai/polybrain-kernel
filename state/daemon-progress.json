@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-07T18:17:42.085Z",
-  "last_run_id": "47888876742",
-  "canon_rows_after": 1653,
-  "last_heartbeat_hash": "6b85720caf6d1115005be847d99f412aaae537df67319b56672530d387e55be3",
+  "last_tick_at": "2026-12-08T09:36:41.100Z",
+  "last_run_id": "48031152266",
+  "canon_rows_after": 1655,
+  "last_heartbeat_hash": "5665609daa562dad469d26218600d3817cc464cde25e438b50320fb94de5b91a",
   "last_witness": {
-    "claim_id": "q09-canon-immutability",
+    "claim_id": "q10-experiment-isolated",
     "verdict": "PASS",
-    "detail": "recall 1.00 ≥ 0.6, numerics matched",
-    "row_hash": "29fcd65d4df3be27ae51c8c2fdd5b9725352e02c70b76c51a54ba821a5b0e86f"
+    "detail": "recall 0.78 ≥ 0.6, numerics matched",
+    "row_hash": "5e443dc33a3d3d891a391310c0d6e99c125db43471b18309f9b72db9d45100fe"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-11T13:24:18.036Z",
-  "last_run_id": "48791645767",
-  "canon_rows_after": 1665,
-  "last_heartbeat_hash": "e3367779aefb01428623afb2dd099e284f9dfd7b73709670e418acc592437d80",
+  "last_tick_at": "2026-12-12T09:05:49.495Z",
+  "last_run_id": "48955778911",
+  "canon_rows_after": 1667,
+  "last_heartbeat_hash": "44911496c912ddc704019accafff042fd11d2983d56121b218f312b36fddebd7",
   "last_witness": {
-    "claim_id": "q15-andysalvo-com-live",
-    "verdict": "FAIL",
-    "detail": "recall 0.27 < 0.6",
-    "row_hash": "0b43c27ef3c578e34944e7012622431a259df365b70e5c9749758a47e9e2a249"
+    "claim_id": "q16-polycode-npm",
+    "verdict": "PASS",
+    "detail": "recall 0.63 ≥ 0.6, numerics matched",
+    "row_hash": "cb3bd7bae1c37189f389d04c24116e5db51a48a1a638e842e0683dcf2964388f"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

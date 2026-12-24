@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-24T13:08:30.533Z",
-  "last_run_id": "51591495698",
-  "canon_rows_after": 1729,
-  "last_heartbeat_hash": "0f7884391eaa81f380bdfc32e249de4ad19e7a7fdd3dc3454286586320a70641",
+  "last_tick_at": "2026-12-24T22:26:35.139Z",
+  "last_run_id": "51678146546",
+  "canon_rows_after": 1731,
+  "last_heartbeat_hash": "06b63a65fa5642b27808c29d9dd44a2ba6cb548f1bd092d96a5367b4ee3e70d4",
   "last_witness": {
-    "claim_id": "q13-zenodo-followup",
+    "claim_id": "q14-kernel-github-public",
     "verdict": "PASS",
-    "detail": "recall 0.70 ≥ 0.6, numerics matched",
-    "row_hash": "daf28cdf410cf304c022fa75087f3966185610dff4e36208e59d81cad21b34bd"
+    "detail": "recall 0.60 ≥ 0.6, numerics matched",
+    "row_hash": "4c0c805b4fa401f33a752b7cf550494564ac59afd08e62d7cb93094a4a08a0e4"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

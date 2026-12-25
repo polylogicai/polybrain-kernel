@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-24T22:26:35.139Z",
-  "last_run_id": "51678146546",
-  "canon_rows_after": 1731,
-  "last_heartbeat_hash": "06b63a65fa5642b27808c29d9dd44a2ba6cb548f1bd092d96a5367b4ee3e70d4",
+  "last_tick_at": "2026-12-25T04:24:35.343Z",
+  "last_run_id": "51724066061",
+  "canon_rows_after": 1733,
+  "last_heartbeat_hash": "66d85b58d0754aa12f29b923ef8c2cd04b6af089dbc54eef7c381295c667cccf",
   "last_witness": {
-    "claim_id": "q14-kernel-github-public",
-    "verdict": "PASS",
-    "detail": "recall 0.60 ≥ 0.6, numerics matched",
-    "row_hash": "4c0c805b4fa401f33a752b7cf550494564ac59afd08e62d7cb93094a4a08a0e4"
+    "claim_id": "q15-andysalvo-com-live",
+    "verdict": "FAIL",
+    "detail": "recall 0.27 < 0.6",
+    "row_hash": "227802a928c83b0c114a8494b5bf3ad82862f84ddd569acd684544d24648cc1d"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

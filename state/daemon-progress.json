@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2026-12-29T14:27:36.955Z",
-  "last_run_id": "52541262948",
-  "canon_rows_after": 1757,
-  "last_heartbeat_hash": "bf45927940fc7719e307f3389745d1c5c126a49a7c2ae164abdb64bf2b7ed7fb",
+  "last_tick_at": "2026-12-29T23:00:10.504Z",
+  "last_run_id": "52632479104",
+  "canon_rows_after": 1759,
+  "last_heartbeat_hash": "8c083a9d4a27b1e8b40fcc26384cfa68f0bc5bc2ef4b02650757d59bb8df68db",
   "last_witness": {
-    "claim_id": "q10-experiment-isolated",
+    "claim_id": "q11-polylogicai-live",
     "verdict": "PASS",
     "detail": "recall 0.78 ≥ 0.6, numerics matched",
-    "row_hash": "3a2a8d3a3edea0401cc9ddc184ef340c4dfcc4fde4860b44e9f4e3b6a0f081d3"
+    "row_hash": "2d010a0c9a2da71e7d1c4721b63602530ea914accac787889f7fd98f25795eeb"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"

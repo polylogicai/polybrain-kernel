@@ -1,13 +1,13 @@
 {
-  "last_tick_at": "2027-01-01T14:25:24.472Z",
-  "last_run_id": "53151505839",
-  "canon_rows_after": 1775,
-  "last_heartbeat_hash": "a963cf83ece9986decd86f78c1c24bca89739f4ee8c9f98dbd2dfa4ad1db99a4",
+  "last_tick_at": "2027-01-01T23:11:32.824Z",
+  "last_run_id": "53214403922",
+  "canon_rows_after": 1777,
+  "last_heartbeat_hash": "f91cad633951c801ad3322b98d53c0629d4fc83c016ef1445954b74f1e24cd69",
   "last_witness": {
-    "claim_id": "q02-channel-a-pool",
+    "claim_id": "q03-conservativity-recall",
     "verdict": "PASS",
-    "detail": "recall 0.75 ≥ 0.6, numerics matched",
-    "row_hash": "1225e717c5fbe286224be215f89aebefe73676dababaa0f7076173d6adc21075"
+    "detail": "recall 0.80 ≥ 0.6, numerics matched",
+    "row_hash": "d26a968a2b091d20677f89482d69bfb323f5f3c46d339351095a13647ad09419"
   },
   "daemon_started_writing_canon_at": "2026-04-24T22:00:00Z",
   "daemon_started_witness_loop_at": "2026-04-25T13:00:00Z"
